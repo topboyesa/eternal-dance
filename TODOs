@@ -1,0 +1,5 @@
+The JS/Node.js Route: Using Node.js with ws or Socket.io (or Go/Elixir) lets you spin up a scalable, YouTube-style chat server in hours rather than weeks. Your C++ game client simply connects to this server over a WebSocket.
+
+The Pure C++ Route: If your game already has a dedicated C++ multiplayer server (using ENet, RakNet, or GameNetworkingSockets), adding a chat packet channel to your existing connection avoids running a second server stack.
+
+2. Graphics style basic, princeOfPorn.
