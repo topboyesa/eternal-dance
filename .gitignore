@@ -1,0 +1,10 @@
+# build output
+build/
+*.exe
+lifegame
+
+# prebuilt raylib, if you build with g++ on Windows
+raylib/
+
+# the chat server's downloaded libraries (npm install brings them back)
+node_modules/
